@@ -1,16 +1,66 @@
-# React + Vite
+# WeatherVue - Advanced Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+WeatherVue is a modern, responsive, and feature-rich weather dashboard application built with React and Vite. It provides real-time weather information, comprehensive forecasts, and an interactive weather radar.
 
-Currently, two official plugins are available:
+## 🌟 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Current Weather Conditions:** Real-time metrics including feels-like temperature, humidity, wind, pressure, UV index, and visibility.
+- **Detailed Forecasts:** 
+  - Hourly forecast displayed as a scrollable timeline.
+  - 7-day extended forecast with visual high/low temperature bar charts.
+- **Interactive Weather Radar:**
+  - Premium Light-themed base map interface.
+  - Interactive playback and slider to view historical/nowcast data.
+  - **Dynamic Layer Differentiations with Color Legends:**
+    - `Rainfall Layer`: From Light to Extreme rain using a smooth color gradient.
+    - `Cloud Cover Layer`: Interactive satellite infrared map.
+    - `Temperature Layer`: Global thermal gradients representing low to high temperatures.
+- **Modern User Interface:** Glassmorphism styling, clean modern typography, and dynamic icons using Lucide React.
+- **Extensive Data Providers:** Built using Open-Meteo API for core weather data and RainViewer/OpenWeather APIs for rich radar tiles.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** React 19 + Vite
+- **Maps & Layers:** Leaflet (`react-leaflet`) for displaying responsive map grids.
+- **Data Visualization:** Chart.js (`react-chartjs-2`) for visual data charts and trends.
+- **Icons:** `lucide-react`
+- **Data Sources:** 
+  - [Open-Meteo](https://open-meteo.com) for granular forecasts.
+  - [RainViewer](https://www.rainviewer.com/api.html) for scalable radar and satellite map tiles.
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To get a local copy up and running, follow these simple steps:
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. **Clone the repository or navigate to your project directory:**
+   ```bash
+   cd "Weather App"
+   ```
+
+2. **Install package dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **View the application:**
+   Open your browser and navigate to `http://localhost:5173/`
+
+## 📁 Project Structure
+
+- `/src/components/weather` - Contains core weather display components (Hourly, Weekly, Details).
+- `/src/components/visual` - Data visualization, charts, and the interactive `RadarMap`.
+- `/src/contexts` - React contexts (e.g., `WeatherContext.jsx`) used for global state management.
+
+---
+
+> **Note:** The temperature and specific map layers utilize free or demonstration tiers of modern weather tile APIs to build the visual graphs without requiring complex API key setups out of the box.
